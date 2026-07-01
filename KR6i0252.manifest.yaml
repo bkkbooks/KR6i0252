@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0252/v1
+canonical_location: https://kanripo.org/bkk/KR6i0252/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 菩薩訶色欲法經
+  identifiers:
+    alt_id:
+    - T15n0615
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0615.xml
+    old_id: T15n0615
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0252_000.yaml, hash: 'sha256:738b9ec7a0ffd7699debed99d2b44327d20c71d5cf269677a053be0d5ce57767'}
+  - {seq: 1, filename: KR6i0252_001.yaml, hash: 'sha256:dba062e57c8bc689357f891b4d4008defb5e052aa6ab37349c1e46dd2cbe56d9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0252_001.markers.yaml, hash: 'sha256:297c22d2d0f244cc14f1899bf3f6576b42572ab80b1398517913a44b6e1fc12a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0252_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 315
+  label: 菩薩訶色欲法經
+  type: juan
+  level: 1
+hash: sha256:cf22df168063dce4732974ce6766135210e87260760c571c1b97e3b637f062fe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
