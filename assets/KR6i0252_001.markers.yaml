@@ -90,15 +90,12 @@ markers:
   - {type: punctuation, offset: 243, content: ，, id: KR6i0252_T_001-bkkpn54}
   - {type: punctuation, offset: 247, content: ；, id: KR6i0252_T_001-bkkpn55}
   - {type: punctuation, offset: 251, content: ，, id: KR6i0252_T_001-bkkpn56}
-  - {type: substitution, offset: 251, original: 尠, replacement: 鮮, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1450}}
   - {type: punctuation, offset: 255, content: 。, id: KR6i0252_T_001-bkkpn57}
   - {type: line-break, offset: 257, content: '', id: KR6i0252_T_001-0286b05, ed: T, 'n': 0286b05}
   - {type: punctuation, offset: 259, content: ，, id: KR6i0252_T_001-bkkpn58}
-  - {type: substitution, offset: 259, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
   - {type: punctuation, offset: 263, content: ，, id: KR6i0252_T_001-bkkpn59}
   - {type: punctuation, offset: 267, content: ；, id: KR6i0252_T_001-bkkpn60}
   - {type: punctuation, offset: 271, content: ，, id: KR6i0252_T_001-bkkpn61}
-  - {type: substitution, offset: 271, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: line-break, offset: 274, content: '', id: KR6i0252_T_001-0286b06, ed: T, 'n': 0286b06}
   - {type: punctuation, offset: 275, content: ，, id: KR6i0252_T_001-bkkpn62}
   - {type: variant, offset: 277, length: 1, content: 俎, 明: 𦵔}
@@ -116,4 +113,4 @@ markers:
   - {type: xml-element, offset: 315, content: '', id: pT15p0286a2910_end, name: p, role: close, attrs: {'xml:id': pT15p0286a2910, 'cb:place': inline}}
   - {type: line-break, offset: 315, content: '', id: KR6i0252_T_001-0286b09, ed: T, 'n': 0286b09}
   back: []
-hash: sha256:297c22d2d0f244cc14f1899bf3f6576b42572ab80b1398517913a44b6e1fc12a
+hash: sha256:ce0f3bc6bbb726084387f7d89232c3ac2f169ab37a6569914fd10fba2a2155ad

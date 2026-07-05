@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0252_000.yaml, hash: 'sha256:738b9ec7a0ffd7699debed99d2b44327d20c71d5cf269677a053be0d5ce57767'}
-  - {seq: 1, filename: KR6i0252_001.yaml, hash: 'sha256:dba062e57c8bc689357f891b4d4008defb5e052aa6ab37349c1e46dd2cbe56d9'}
+  - {seq: 1, filename: KR6i0252_001.yaml, hash: 'sha256:491f5695c65fac71361275b6ef467628719883d45e4c468b994f770a0f2175fc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0252_001.markers.yaml, hash: 'sha256:297c22d2d0f244cc14f1899bf3f6576b42572ab80b1398517913a44b6e1fc12a'}
+  - {seq: 0, role: markers, filename: assets/KR6i0252_000.markers.yaml, hash: 'sha256:b22d8dac5850045c7c59733e41e31eb42b645a722fbe240ed15347b52ba3522b'}
+  - {seq: 1, role: markers, filename: assets/KR6i0252_001.markers.yaml, hash: 'sha256:ce0f3bc6bbb726084387f7d89232c3ac2f169ab37a6569914fd10fba2a2155ad'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 菩薩訶色欲法經
   type: juan
   level: 1
-hash: sha256:cf22df168063dce4732974ce6766135210e87260760c571c1b97e3b637f062fe
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7f376b193ad611df1ae86ab5e99569845ae49d6e8677edf5912f8d9ebab3ffae
