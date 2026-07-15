@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0252/v1
 canonical_location: https://kanripo.org/bkk/KR6i0252/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 菩薩訶色欲法經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0252_000.yaml, hash: 'sha256:738b9ec7a0ffd7699debed99d2b44327d20c71d5cf269677a053be0d5ce57767'}
-  - {seq: 1, filename: KR6i0252_001.yaml, hash: 'sha256:491f5695c65fac71361275b6ef467628719883d45e4c468b994f770a0f2175fc'}
+  - {seq: 1, filename: KR6i0252_001.yaml, hash: 'sha256:dba062e57c8bc689357f891b4d4008defb5e052aa6ab37349c1e46dd2cbe56d9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0252_000.markers.yaml, hash: 'sha256:b22d8dac5850045c7c59733e41e31eb42b645a722fbe240ed15347b52ba3522b'}
-  - {seq: 1, role: markers, filename: assets/KR6i0252_001.markers.yaml, hash: 'sha256:ce0f3bc6bbb726084387f7d89232c3ac2f169ab37a6569914fd10fba2a2155ad'}
+  - {seq: 1, role: markers, filename: assets/KR6i0252_001.markers.yaml, hash: 'sha256:621d42a91bb6cc98d004bf1b60eb1ef64c181a1ff90eb12cb90d0b4198c5b913'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 菩薩訶色欲法經
   type: juan
   level: 1
-hash: sha256:7f376b193ad611df1ae86ab5e99569845ae49d6e8677edf5912f8d9ebab3ffae
+hash: sha256:cffa071941cff036efd2379fb0b6c8fd0d03b7f9c68f2174957d909d90d9d376
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
